@@ -28,7 +28,7 @@
 
 ## Автообновление и ссылка
 
-Репозиторий следует оставить публичным, чтобы подписка была доступна Happ без входа в GitHub. Workflow `.github/workflows/update.yml` запускается раз в шесть часов, пересобирает список и публикует файлы через GitHub Pages. URL подписки будет `https://<владелец>.github.io/<репозиторий>/happ-subscription.txt`. Для первой публикации в Settings → Pages выберите источник `GitHub Actions`.
+Репозиторий следует оставить публичным, чтобы подписка была доступна Happ без входа в GitHub. Рабочая raw-ссылка: `https://raw.githubusercontent.com/imoogggyou-ctrl/happ-free-subscription/main/happ-subscription.txt`. Workflow `.github/workflows/update.yml` запускается раз в шесть часов и публикует файлы через GitHub Pages по адресу `https://imoogggyou-ctrl.github.io/happ-free-subscription/happ-subscription.txt` после успешного деплоя.
 
 После импорта в Happ используйте добавление подписки по URL, вставив полный HTTPS URL файла. Также можно сначала скачать `happ-subscription.txt` и импортировать его через буфер обмена или файл, если установленная версия Happ это предлагает. В Happ выполните обновление подписки и проверьте ping/подключение.
 
