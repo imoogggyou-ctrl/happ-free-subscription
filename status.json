@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-15T20:01:08Z",
+  "sources": [],
+  "counts": {
+    "reachable_tcp": 0,
+    "unreachable_tcp": 0,
+    "invalid_or_duplicate": 0,
+    "published": 0
+  },
+  "note": "Expanded source review; no compatible configuration with explicit owner redistribution permission was verified. No endpoint checks were performed."
+}
