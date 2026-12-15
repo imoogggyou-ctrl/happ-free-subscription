@@ -1,0 +1,2 @@
+# Verified Happ-compatible configurations
+# Currently empty: no source with clear owner authorization and compatible profiles was verified.
