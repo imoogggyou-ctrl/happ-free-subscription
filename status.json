@@ -1,11 +1,40 @@
 {
-  "checked_at_utc": "2026-12-15T20:01:08Z",
-  "sources": [],
+  "checked_at_utc": "2026-12-15T21:05:14Z",
+  "sources": [
+    {
+      "name": "VPNGate",
+      "url": "https://www.vpngate.net/en/about_faq.aspx",
+      "compatible_candidates": 0,
+      "published": 0,
+      "note": "Free volunteer relays, but published connection methods are not Happ subscription formats."
+    },
+    {
+      "name": "VPNBook Outline",
+      "url": "https://www.vpnbook.com/freevpn/outline-vpn",
+      "compatible_candidates": 3,
+      "published": 0,
+      "note": "Shadowsocks endpoints are Happ-compatible; no explicit public redistribution permission found, and service terms state personal use only."
+    },
+    {
+      "name": "VPNBook OpenVPN",
+      "url": "https://www.vpnbook.com/freevpn/openvpn",
+      "compatible_candidates": 0,
+      "published": 0,
+      "note": "OpenVPN endpoint list is not a supported Happ subscription format."
+    },
+    {
+      "name": "GitHub public aggregator",
+      "url": "https://github.com/freeVpnMan/abc-configs-free-vpn-proxy",
+      "compatible_candidates": null,
+      "published": 0,
+      "note": "Public collection does not establish per-server owner permission."
+    }
+  ],
   "counts": {
     "reachable_tcp": 0,
     "unreachable_tcp": 0,
     "invalid_or_duplicate": 0,
     "published": 0
   },
-  "note": "Expanded source review; no compatible configuration with explicit owner redistribution permission was verified. No endpoint checks were performed."
+  "note": "Reviewed VPNGate, VPNBook, and a public GitHub aggregator. No configuration met both Happ compatibility and explicit owner permission for public redistribution. Endpoint reachability, VPN handshake, ping, and geolocation were not tested."
 }
